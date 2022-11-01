@@ -5,3 +5,4 @@ Welcome to the MDRS wiki!
 * global time alignment works
 * I0 correction work?
 * can handle bad data with I0 or I1 approaches 0 (both plus and negative)
+* need to implement a file checker for each process, otherwise it just crashes
