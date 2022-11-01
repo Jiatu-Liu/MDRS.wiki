@@ -4,3 +4,4 @@ Welcome to the MDRS wiki!
 * export smoothed data, LCA and export in progress
 * global time alignment works
 * I0 correction work?
+* can handle bad data with I0 or I1 approaches 0 (both plus and negative)
